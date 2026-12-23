@@ -12,7 +12,7 @@ My tech stack is react, java (in a dynamic site), javascript, python, robot fram
 
 Fun Facts: 
 
-- I use AI. 
+- I use AI (like an intelligence prosthesis, an enhancer)
 - I enjoy science fiction like neuromancer, 2001: a space odyssey ...
-- Hobbies: travel, read, photography 
+- Hobbies: program, travel, read books, to visit bars, photography
 
