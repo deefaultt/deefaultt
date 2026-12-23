@@ -14,5 +14,5 @@ Fun Facts:
 
 - I use AI. 
 - I enjoy science fiction like neuromancer, 2001: a space odyssey ...
-- Hobbies: photography, travel, read, legos 
+- Hobbies: travel, read, photography 
 
